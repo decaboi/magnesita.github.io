@@ -1,0 +1,56 @@
+
+/* ==================================================
+styles.css – Estilos personalizados para el proyecto
+Basado en Bootstrap 5, con tema verde institucional
+================================================== */
+:root {
+--verde-minero: #006400;
+/* Dark Green */
+--verde-claro: #2e8b57;
+/* Sea Green */
+--beige-fondo: #f8f9fa;
+}
+/* Navbar personalizado */
+.navbar-verde {
+background-color: var(--verde-minero) !important;
+}
+.navbar-verde .navbar-brand,
+.navbar-verde .nav-link {
+color: white !important;
+}
+.navbar-verde .nav-link:hover {
+color: #e0f0e0 !important;
+}
+/* Secciones */
+.hero-section {
+background-color: var(--beige-fondo);
+text-align: center;
+}
+.section-title {
+color: var(--verde-minero);
+font-weight: bold;
+}
+.highlight {
+color: var(--verde-minero);
+}
+/* Tarjetas interactivas */
+.card {
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+
+transform: translateY(-5px);
+box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+/* Footer */
+.footer-section {
+background-color: var(--verde-minero);
+color: white;
+margin-top: 3rem;
+}
+/* Ajustes de accesibilidad y tipografía */
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+}

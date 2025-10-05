@@ -1,0 +1,14 @@
+proyecto-magnesita-venezuela/
+│
+├── index.html
+← Página principal (HTML5 semántico)
+├── css/
+│ └── styles.css
+← Estilos personalizados (sobre Bootstrap)
+├── js/
+│ └── main.js
+← Comportamientos interactivos
+├── assets/
+│ └── (opcional: imágenes, íconos, etc.)
+└── README.md
+← Documentación básica del proyecto
